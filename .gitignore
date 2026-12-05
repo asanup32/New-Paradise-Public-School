@@ -1,0 +1,11 @@
+# local scratch
+_*.html
+*.log
+
+# local verification screenshots (large, not part of the site)
+shots/
+
+# OS noise
+.DS_Store
+Thumbs.db
+desktop.ini
