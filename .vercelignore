@@ -1,1 +1,10 @@
+# Not part of the deployed site
 shots/
+tools/
+README.md
+DEPLOY.md
+.gitignore
+.vercelignore
+_headers
+assets/Logo Final1.png
+assets/logo.jpeg
